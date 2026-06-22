@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KInoZARU</string>
+    <string name="loading_movies">Ładowanie filmów…</string>
+    <string name="loading_details">Pobieranie danych o filmie…</string>
+    <string name="movie_details">Szczegóły filmu</string>
+    <string name="back">Wstecz</string>
+    <string name="loading_time">Czas ładowania</string>
+    <string name="description">Opis</string>
+    <string name="reviews">Recenzje</string>
+    <string name="recommended">Polecane</string>
+    <string name="director">Reżyser:</string>
+    <string name="year">Rok produkcji:</string>
+    <string name="genre">Gatunek:</string>
+    <string name="error">Błąd:</string>
+</resources>

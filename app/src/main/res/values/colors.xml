@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_orange">#F29231</color>
+    <color name="brand_orange_dark">#D97A1A</color>
+    <color name="brand_blue">#2E6B85</color>
+    <color name="brand_blue_dark">#1D4E63</color>
+    <color name="brand_black">#000000</color>
+    <color name="brand_background">#0B1118</color>
+    <color name="brand_surface">#141C26</color>
+    <color name="ic_launcher_background">#000000</color>
+</resources>
